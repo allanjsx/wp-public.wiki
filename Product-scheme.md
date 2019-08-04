@@ -1,3 +1,4 @@
+***Products payload scheme***
 ````
 {
     "defaultProductIdMatchBoost": number | required, value 0 - 100 | default weight boost when product id matched.
@@ -22,3 +23,9 @@
     ]
 }
 ````
+-----------
+***Wallpaper item optional fields***
+```
+productIds: array of strings | optional | array of product ids that the wallpaper want to exact match. Once matched, the score of the matched items will be boosted very high.
+onlyMatchProductId: boolean | optional | if true, will only match explicit product ids. Will skip matching by keywords.
+```
