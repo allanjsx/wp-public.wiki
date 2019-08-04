@@ -12,7 +12,7 @@
             "productName": string | requred | product display name
             "productPrice": string | requred | product price
             "productId": string | required | product unique id for strict matching
-            "weight": number | optional, value can be 0 - 100 | override default product weight. Specify if need to boost this specific product.
+            "weight": number | optional, make sure it falls in to 3 levels. low(default)=0, medium= 5, high=10 | override default product weight. Specify if need to boost this specific product.
             "matchAnyKeyword": [
                 {
                     keyword: string | required | keyword to match in caption or category if specified 
