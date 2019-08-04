@@ -4,7 +4,6 @@
     "defaultProductWeight": number | required, value 0 - 100 | default weight for each product
     "defaultKeywordWeight": number | required, value 0 - 100 | default weight for matched keyword
     "maxNumberOfProductsToShow": number | required, value can be 1 - 3
-    "showPrice": bool | optional
     "products": [
         {
             "productImage": string | required | url
