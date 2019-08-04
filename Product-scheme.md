@@ -16,7 +16,7 @@
                 {
                     keyword: string | required | keyword to match in caption or category if specified
                     matchType: string | optional, value can be "category" | if not specified, match caption only. 
-                    weight: number | optional, value can be 0 - 100 | override keyword default weight
+                    weight: number | optional, make sure it falls in to 3 levels. low(default)=0, medium= 5, high=10 | override keyword default weight
                 }
             ]
         }
